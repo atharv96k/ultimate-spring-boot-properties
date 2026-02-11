@@ -1,6 +1,9 @@
 🍃 Spring Boot Essential 100
 The Definitive Guide to the Most Important application.properties for Modern Java Development.
 
+👋 Want to contribute?
+Help us reach the "Essential 100" or improve existing descriptions! Please read the [Contributing Guidelines](Contributing.md) before submitting a Pull Request.
+
 ### 🌐 Server & Network Properties
 
 | Property | Description |
